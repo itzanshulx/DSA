@@ -1,0 +1,23 @@
+class Solution:
+    def fourSum(self, nums: list[int], target: int) -> list[list[int]]:
+        nums.sort()
+        n=len(nums)
+        res=set()
+
+        for i in range(n):
+            for j in range(i+1,n):
+                
+                left=j+1
+                right=n-1
+                while left<right:
+                    sum = nums[i]+nums[j]+nums[left]+nums[right]
+                    if sum<target:
+                        left+=1
+                    elif sum>target:
+                        right-=1
+                    else:
+                        res.add(tuple([nums[i],nums[j],nums[left],nums[right]]))
+                        left+=1
+                        right-=1
+        print(res)
+        return (list(res))    
