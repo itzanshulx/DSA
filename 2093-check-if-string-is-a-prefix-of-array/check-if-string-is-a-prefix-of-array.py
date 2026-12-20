@@ -1,10 +1,10 @@
 class Solution:
     def isPrefixString(self, s: str, words: list[str]) -> bool:
-        res=""
+        res=[]
         for i in range(len(words)):
-            res+=words[i]
-            print(res)
+            res.append(words[i])
+            # print(res)
 
-            if s==res:
+            if s==''.join(res):
                 return True
         return False 
