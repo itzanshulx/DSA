@@ -9,4 +9,4 @@ class Solution:
         deletion=0
         for i in range(len(arr)-k):
             deletion+=arr[i]
-        return deletion
+        return deletion 
