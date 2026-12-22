@@ -1,7 +1,7 @@
 class Solution:
     def reversePairs(self, nums: list[int]) -> int:
         def merge_sort(nums):
-            count=0
+            # count=0
             if len(nums)<=1:return nums,0
             
             mid=len(nums)//2
